@@ -1,0 +1,53 @@
+{
+  "name": "@next-ai-drawio/agh-mcp-server",
+  "version": "0.4.15",
+  "type": "module",
+  "exports": "./index.mjs",
+  "description": "Next AI Draw.io MCP server for AGH: draw.io diagrams on a live browser canvas the AI and you both edit, with versions and undo",
+  "license": "Apache-2.0",
+  "author": "DayuanJiang",
+  "homepage": "https://github.com/DayuanJiang/next-ai-draw-io/tree/main/packages/mcp-server#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+    "directory": "packages/mcp-server"
+  },
+  "bugs": {
+    "url": "https://github.com/DayuanJiang/next-ai-draw-io/issues"
+  },
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "mcp",
+    "mcp-server",
+    "drawio",
+    "draw.io",
+    "diagram",
+    "flowchart"
+  ],
+  "files": [
+    "index.mjs",
+    "mcp.json",
+    "SETUP.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool",
+      "mcp"
+    ]
+  }
+}
