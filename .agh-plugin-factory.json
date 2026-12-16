@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "@next-ai-drawio/agh-mcp-server",
+  "version": "0.4.15",
+  "canonicalId": "npm:@next-ai-drawio/mcp-server@0.4.15",
+  "originRepo": "DayuanJiang/next-ai-draw-io",
+  "sourceDigest": "sha256:ba9c7ccff4867a84b27378662510800b47497eaa0c703bd135189888657398a2",
+  "candidateDigest": "sha256:ff693b9b6db27d8fc10a8d638369fe9f4fd6b0e2fb860bb99952cba914919348",
+  "updatedAt": "2026-12-16T09:28:36.832Z"
+}
